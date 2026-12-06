@@ -219,20 +219,55 @@
 </tr>
 
 <tr>
+<td align="center">┃</td>
+<td></td>
+</tr>
+
+<tr>
 <td align="center" valign="top" width="150">
 
-🟠<br>
-2026.08 ~
+🔵<br>
+**2026.09 ~ 2026.11**
 
 </td>
 <td valign="top">
 
-### 🛣️ [ALOM-WEB](https://github.com/TEAM-ALOM)
-`FastAPI` ...
+### 🛡️ [X-Guard](https://github.com/chiyeon01/xguard-onem2m)
+`Python` `oneM2M` `YOLOv8` `Arduino` `MQTT` `Docker` `Kubernetes` `Streamlit`
 
-세종대학교 중앙동아리 ALOM 웹페이지 개발중..
+**oneM2M Hackathon 2026** 참가작(Team ALOM)으로, 컨베이어 위 제품의 이물질을 근적외선(850nm) 카메라와 YOLOv8n으로 실시간 검출해 자동으로 걸러내는 **Edge AI 검사 시스템**입니다.
 
-- 추가 기능 개발중..
+- IR 센서가 제품을 감지하면 촬영 → AI 판정 → 서보 리젝터로 불량품 배출까지 **oneM2M 구독 알림으로 자동 연결**
+- 센서 게이트웨이 · 이미지 · AI · 리젝터 · 대시보드를 모두 oneM2M AE로 구성해 **AI를 로컬 PC와 MEC 서버 간에 쉽게 이동** 가능
+- 직접 촬영·라벨링한 NIR 데이터로 YOLOv8n 학습, **테스트 mAP@0.5 96.1%** 달성
+
+🔗 [Hackster 프로젝트 페이지](https://www.hackster.io/alom/x-guard-onem2m-based-edge-ai-foreign-object-inspection-43bd98)
+
+</td>
+</tr>
+
+<tr>
+<td align="center">┃</td>
+<td></td>
+</tr>
+
+<tr>
+<td align="center" valign="top" width="150">
+
+🔵<br>
+**2026.11 ~ 2026.12**
+
+</td>
+<td valign="top">
+
+### 🔌 [Arduino Dr.](https://github.com/chiyeon01/arduino-dr)
+`Flutter` `Dart` `Claude API` `YOLO11n-seg` `TFLite`
+
+**2026 AI 로봇학과 학술제** 출품작으로, 아두이노 회로 사진과 스케치(.ino) 파일을 함께 분석해 회로가 동작하지 않는 원인을 찾아주는 **Flutter 앱**입니다.
+
+- 자이로 센서로 촬영 각도를 안내해 5방향 사진을 찍고, 코드와 함께 Claude API로 보내 **잘못 꽂힌 핀 · 빵판 줄을 문제별로 진단**
+- 휴대폰에서 YOLO11n-seg TFLite 모델로 전선 영역을 분할하고 **양 끝점을 계산해 배선 판단 정확도 향상**
+- 센서 이름 검색이나 사진 촬영만으로 연결 방법 · 예제 코드를 보여주는 **센서 사용법 가이드** 제공
 
 </td>
 </tr>

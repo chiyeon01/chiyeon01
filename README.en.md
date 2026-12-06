@@ -217,20 +217,55 @@ A **road-condition management system** that first estimates impact magnitude via
 </tr>
 
 <tr>
+<td align="center">┃</td>
+<td></td>
+</tr>
+
+<tr>
 <td align="center" valign="top" width="150">
 
-🟠<br>
-2026.08 ~
+🔵<br>
+**2026.09 ~ 2026.11**
 
 </td>
 <td valign="top">
 
-### 🛣️ [ALOM-WEB](https://github.com/TEAM-ALOM)
-`FastAPI` ...
+### 🛡️ [X-Guard](https://github.com/chiyeon01/xguard-onem2m)
+`Python` `oneM2M` `YOLOv8` `Arduino` `MQTT` `Docker` `Kubernetes` `Streamlit`
 
-ALOM WEB PAGE DEV..
+Our **oneM2M Hackathon 2026** entry (Team ALOM): an **Edge AI inspection system** that detects foreign objects on a conveyor in real time with a near-infrared (850 nm) camera and YOLOv8n, and rejects them automatically.
 
-- SETTING..
+- When an IR sensor detects a product, capture → AI verdict → servo rejection are **chained automatically through oneM2M subscription notifications**
+- Sensor gateway, image service, AI, rejector and dashboard are all oneM2M AEs, so **the AI can move between a local PC and a MEC server** with minimal changes
+- Trained YOLOv8n on NIR images we captured and labeled ourselves, reaching **96.1% mAP@0.5 on the test set**
+
+🔗 [Hackster project page](https://www.hackster.io/alom/x-guard-onem2m-based-edge-ai-foreign-object-inspection-43bd98)
+
+</td>
+</tr>
+
+<tr>
+<td align="center">┃</td>
+<td></td>
+</tr>
+
+<tr>
+<td align="center" valign="top" width="150">
+
+🔵<br>
+**2026.11 ~ 2026.12**
+
+</td>
+<td valign="top">
+
+### 🔌 [Arduino Dr.](https://github.com/chiyeon01/arduino-dr)
+`Flutter` `Dart` `Claude API` `YOLO11n-seg` `TFLite`
+
+Our entry for the **2026 AI Robotics Department Academic Festival**: a **Flutter app** that analyzes photos of an Arduino circuit together with its sketch (.ino) to find out why the circuit doesn't work.
+
+- Guides 5-angle photo capture with the gyroscope, then sends the photos and code to the Claude API to **diagnose miswired pins and breadboard rows issue by issue**
+- Runs a YOLO11n-seg TFLite model on the phone to segment wires and **compute their endpoints for more accurate wiring analysis**
+- **Sensor usage guide**: search by name or snap a photo to get wiring instructions and example code
 
 </td>
 </tr>
